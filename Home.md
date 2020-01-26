@@ -94,7 +94,7 @@ Mein wöchentlicher Ernährungsplan - Zu jeder Mahlzeit Wasser (keine Softdrinks
 * 90g gekochter Lachs
 <p>
 
-- 286 Kalorien
+- **286 Kalorien**
 - 12g Fett
 - 40g Protein
 - 4g Kohlenhydrate
@@ -113,7 +113,7 @@ Mein wöchentlicher Ernährungsplan - Zu jeder Mahlzeit Wasser (keine Softdrinks
 * 5-10 japanische Gurken
 <p>
 
-- 412 Kalorien
+- **412 Kalorien**
 - Fett: 15g
 - Protein: 37g
 - Kohlenhydrate: 25g
