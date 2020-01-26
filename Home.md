@@ -86,8 +86,20 @@ Mein wöchentlicher Ernährungsplan - Zu jeder Mahlzeit Wasser (keine Softdrinks
 
 
 ## Israelisches_Frühstück
+* 30g Feta Käse
+* 2 Esslöffel Hummus
+* 1/4 rote Paprika
+* 1/4 grüne Paprika
+* 1/4 in Scheiben geschnittene Gurke
+* 90g gekochter Lachs
+
+- 286 Kalorien
+- 12g Fett
+- 40g Protein
+- 4g Kohlenhydrate
 ## Pome_Grapefruit_Shake
 ## Fiesta_Omelett
+* 
 ## Vollkornbrot_mit_gesalzenen_Tomaten
 ## Tripple_Berry_Cooler
 ## All_Bran_Cerealien
