@@ -7,7 +7,7 @@ Snacks:
 * 	Erdnüsse 
 * 	Pikanter Hummus mit ofengerösteter Paprika
 * 	Erdbeer-Bananen-Mousse
-* 	Avocados, Weintrauben, Kiwi, Orangen, Mandarinen, Melonen
+* 	Avocados, Weintrauben, Kiwi, Orangen, Mandarinen, Karotten
 * 	Smoothies: Antioxidant Blast, Patriotic, Chocolate Mint, Peach Delight, Pina Colada
 <p>
 <p>
