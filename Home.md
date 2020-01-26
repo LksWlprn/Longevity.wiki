@@ -1,6 +1,8 @@
 Willkommen im Longevity Wiki!
 Die wichtigsten Faktoren unserer Alterung sind Inflammation, die Überreaktion unseres Immunsystems, Glykation, die Quervernetzung in unserem Körper bildet und in so auf zellulärer Ebene versteift, Methylierung, intra- und extrazelluläre Rückstände, todesresistente Zellen oder Mutationen in unseren Genen und Mitochondrien.
-Um diesen entgegenzuwirken müssen die verschiedenen Bereiche unseres Körpers auf unterschiedliche Arten behandelt werden. Wir müssen auf unsere Verdauung, unser Gehirn, unser Herz-Kreislauf System, unser Hormonsystem, unseren Stoffwechsel und unsere Gene achten. Die fundierten wissenschaftlichen Quellen werden hier zur Übersichtlichkeit ausgelassen, aber es sei versichert, dass jede Empfehlung wissenschaftlich untermauert werden kann.
+Um diesen entgegenzuwirken müssen die verschiedenen Bereiche unseres Körpers auf unterschiedliche Arten behandelt werden. Wir müssen auf unsere Verdauung, unser Gehirn, unser Herz-Kreislauf System, unser Hormonsystem, unseren Stoffwechsel und unsere Gene achten. Die fundierten wissenschaftlichen Quellen werden hier zur Übersichtlichkeit ausgelassen, aber es sei versichert, dass jede Empfehlung wissenschaftlich untermauert werden kann. <p>
+
+# Ernährung
 Snacks:
 * 	Erdnüsse 
 * 	Pikanter Hummus mit ofengerösteter Paprika
@@ -204,3 +206,4 @@ Verwendung pflanzlicher Öle (Oliven-, Soja-, Raps-, Maiskeimöl usw.),moderater
   * 	Grüner Tee
 * 	Homocystein unter 7,5 Mikromol pro Liter
 
+# Bewegung
