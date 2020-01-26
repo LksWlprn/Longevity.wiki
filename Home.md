@@ -1,6 +1,8 @@
 Willkommen im Longevity Wiki!
+Die wichtigsten Faktoren unserer Alterung sind Inflammation, die Überreaktion unseres Immunsystems, Glykation, die Quervernetzung in unserem Körper bildet und in so auf zellulärer Ebene versteift, Methylierung, intra- und extrazelluläre Rückstände, todesresistente Zellen oder Mutationen in unseren Genen und Mitochondrien.
+Um diesen entgegenzuwirken müssen die verschiedenen Bereiche unseres Körpers auf unterschiedliche Arten behandelt werden. Wir müssen auf unsere Verdauung, unser Gehirn, unser Herz-Kreislauf System, unser Hormonsystem, unseren Stoffwechsel und unsere Gene achten. Die fundierten wissenschaftlichen Quellen werden hier zur Übersichtlichkeit ausgelassen, aber es sei versichert, dass jede Empfehlung wissenschaftlich untermauert werden kann.
 
-Wöchentlicher Ernährungsplan
+Mein wöchentlicher Ernährungsplan
 ## **Montag**
 - [Frühstück1](#Frühstück1)
 - [Lunch1](#Lunch1)
@@ -54,11 +56,10 @@ Wöchentlicher Ernährungsplan
 # Abendessen6
 # Abendessen7
 <p>
-Die wichtigsten Faktoren unserer Alterung sind Inflammation, die Überreaktion unseres Immun-systems, Glykation, die Quervernetzung in unserem Körper bildet und in so auf zellulärer Ebene versteift, Methylierung, intra- und extrazelluläre Rückstände, todesresistente Zellen oder Mutati-onen in unseren Genen und Mitochondrien.
-Um diesen entgegenzuwirken müssen die verschiedenen Bereiche unseres Körpers auf unter-schiedliche Arten behandelt werden. Wir müssen auf unsere Verdauung, unser Gehirn, unser Herz-Kreislauf System, unser Hormonsystem, unseren Stoffwechsel und unsere Gene achten. Die fundierten wissenschaftlichen Quellen werden hier zur Übersichtlichkeit ausgelassen, aber es sei versichert, dass jede Empfehlung wissenschaftlich untermauert werden kann.
+
 
 # Gehirn:
-Unsere Gedanken führen in unserem Gehirn zur Bildung neuer Neuronenverbindungen durch Nutzung von Stammzellen. Wir können uns also tatsächlich durch unsere eigenen Gedanken pro-grammieren. Daher sollten wir eine Art Gedankenhygiene betreiben, um uns über unsere Dreißi-gerjahre hinaus, auf die uns die Steinzeit nicht vorbereitet hat, dennoch eine gesunde Psyche auf-rechtzuhalten. Wichtige Faktoren zur gesunden Psyche sind:
+Unsere Gedanken führen in unserem Gehirn zur Bildung neuer Neuronenverbindungen durch Nutzung von Stammzellen. Wir können uns also tatsächlich durch unsere eigenen Gedanken programmieren. Daher sollten wir eine Art Gedankenhygiene betreiben, um uns über unsere Dreißigerjahre hinaus, auf die uns die Steinzeit nicht vorbereitet hat, dennoch eine gesunde Psyche aufrechtzuhalten. Wichtige Faktoren zur gesunden Psyche sind:
 •	Optimismus, Vertrauen, Entspannung, Lässigkeit, Toleranz
 •	Zufriedenheit, Balance (zwischen Familie/Freunden, Arbeit und Selbstverwirklichung)
 •	Training durch Lesen, Problemlösung (wie Kreuzworträtsel, Sudoku, Schach, andere Spiele, Programmieren, Matheaufgaben lösen, Finanzen) und Lernen (z.B. Sprachen)
