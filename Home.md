@@ -9,6 +9,8 @@ Snacks:
 * 	Erdbeer-Bananen-Mousse
 * 	Avocados, Weintrauben, Kiwi, Orangen, Mandarinen, Melonen
 * 	Smoothies: Antioxidant Blast, Patriotic, Chocolate Mint, Peach Delight, Pina Colada
+<p>
+<p>
 
 * 	Kein Getreide, keine Fruchtsäfte, sehr wenig Melonen oder Beeren (niedriger glykämischer Ballast), wenig Nüsse, Bohnen, Linsen, Erbsen
 
