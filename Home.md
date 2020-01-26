@@ -37,65 +37,65 @@ Mein wöchentlicher Ernährungsplan
 # Schokoladen-Avocado_Shake
 
 
-# Waldorfsalat mit cremigem Dressing
-# Avocado Salat
+# Waldorfsalat_mit_cremigem_Dressing
+# Avocado_Salat
 
 
-# Tofu Scramble
-# Fruchtiger Frühstücksquark
+# Tofu_Scramble
+# Fruchtiger_Frühstücksquark
 
 
 # Kürbissuppe
-# Blattsalat mit gesundem Dressing
+# Blattsalat_mit_gesundem_Dressing
 
 
-# Gebratenes Hähnchen mit Lauch
-# Shirataki mit Gemüse
+# Gebratenes_Hähnchen_mit_Lauch
+# Shirataki_mit_Gemüse
 
 
-# Israelischer Salat
-Mediterran gebackener Kabeljau
+# Israelischer_Salat
+# Mediterran_gebackener_Kabeljau
 
 
-# Chinesisch gebratene Nudeln
+# Chinesisch_gebratene_Nudeln
 # Hühnersuppe
-# Ginger Turkey Burger
+# Ginger_Turkey_Burger
 
 # Reispfanne
-# Thai Chicken Wrap
+# Thai_Chicken_Wrap
 # Rotkohleintopf
 
 
 # Erbsensuppe
-# Dönerteller ohne Brot und Pommes
-# Grüner Salat mit gesundem Dressing
+# Dönerteller_ohne_Brot_und_Pommes
+# Grüner_Salat_mit_gesundem_Dressing
 
 
 # Steckrübeneintopf
 # Weißkohleintopf
-# Indischer Salat
-# Nussiger Lachs
+# Indischer_Salat
+# Nussiger_Lachs
 
 
-# Amerikanische Maissuppe
+# Amerikanische_Maissuppe
 
 
-# In grünem Tee pochierter Lachs
+# In_grünem_Tee_pochierter_Lachs
 
 
-# Würzige thailändische Pfanne
+# Würzige_thailändische_Pfanne
 
 
-# Miso-Suppe und japanische Gurken
+# Miso-Suppe_und_japanische_Gurken
 
 
-# Vegetaki Suppe
+# Vegetaki_Suppe
 
 
-# Hoisin Chicken
+# Hoisin_Chicken
 
 
-# Krautsalat mit gerösteter Zucchini
+# Krautsalat_mit_gerösteter_Zucchini
 
 
 
