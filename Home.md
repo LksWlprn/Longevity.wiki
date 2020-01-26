@@ -4,7 +4,7 @@ Um diesen entgegenzuwirken müssen die verschiedenen Bereiche unseres Körpers a
 
 Mein wöchentlicher Ernährungsplan
 ## Frühstück
-- [Israelisches Frühstück](#Israelisches Frühstück)
+- [Israelisches_Frühstück](#Israelisches_Frühstück)
 - [Lunch1](#Lunch1)
 - [Abendessen1](#Abendessen1)
 ## Mittagessen
@@ -17,7 +17,7 @@ Mein wöchentlicher Ernährungsplan
 - [Abendessen3](#Abendessen3)
 
 
-# Israelisches Frühstück
+# Israelisches_Frühstück
 # Pome Grapefruit Shake
 
 
