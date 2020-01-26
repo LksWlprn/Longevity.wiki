@@ -33,28 +33,70 @@ Mein wöchentlicher Ernährungsplan
 - [Abendessen7](#Abendessen7)
 
 # Frühstück1
+
+
 # Frühstück2
+
+
 # Frühstück3
+
+
 # Frühstück4
+
+
 # Frühstück5
+
+
 # Frühstück6
+
+
 # Frühstück7
 
+
+
 # Lunch1
+
+
 # Lunch2
+
+
 # Lunch3
+
+
 # Lunch4
+
+
 # Lunch5
+
+
 # Lunch6
+
+
 # Lunch7
 
+
+
 # Abendessen1
+
+
 # Abendessen2
+
+
 # Abendessen3
+
+
 # Abendessen4
+
+
 # Abendessen5
+
+
 # Abendessen6
+
+
 # Abendessen7
+
+
 <p>
 
 
@@ -81,3 +123,61 @@ Natürliche Nahrungsergänzung für ein gesundes Gehirn:
 * 	Phosphatidylcholin (900 Milligramm drei Mal pro Tag)
 * 	SAMe (300 Milligramm zwei Mal pro Tag)
 Bei Schlafbeschwerden: L-Theanin kommt in Tee vor und wirkt entspannend, GABA (500 mg vor dem Schlafengehen), Melatonin (1 mg ausschließlich direkt vor dem Schlafengehen und nicht mitten in der Nacht)
+
+# Nahrungsergänzung:
+##  Herz-Kreislauf-System: 
+ Angioplastie ist die am häufigsten angewandte Methode der Herzoperationen, bei der ein Stent in die Blutbahn gelegt wird, der die Arterie offenhält, obwohl bewiesen ist, dass ein Stent keinen Einfluss auf weitere Herzinfarkte hat. Bypass Surgery ist dabei effektiver. Herzinfarkte sind größtenteils darauf zurückzuführen, dass sich zu viel LDL in den arteriellen Wänden akkumuliert. Dabei verändert es sich durch Oxidation und Radikale und wird vom Immunsystem als Antikörper betrachtet, sodass es angegriffen wird. Die Makrophagen des Immunsystems nehmen nun jedoch so viel LDL auf, dass sie sich aufblasen und instabil werden. Das Immunsystem sorgt nun dafür, dass Muskeln über diese aufgeblasenen Zellen wachsen. Sollten die Muskeln reißen, gelangt der Müll der Makrophagen in den Blutkreislauf, dessen Blut verklumpt, um den Müll aufzuhalten. Dadurch kann ein Thrombus entstehen, der den gesamten Blutkreislauf aufhält und zum Herzinfarkt führt. Ein Herzinfarkt kann auch andere Ursachen haben, aber aufgrund der Häufigkeit dieser Ursache konzentrieren wir uns auf ihre Bekämpfung. Große Risiken sind hierbei:
+* 	Genetische Veranlagung
+* 	Alter (bei Männern über 45, bei Frauen über 55)
+* 	Rauchen (400% höhere Chance einer Herzattacke)
+* 	Übergewicht
+* 	Cholesterol Level über 200
+* 	LDL über 130
+* 	HDL weniger als 40
+* 	Verhältnis von Cholesterol zu HDL über 4
+* 	Homocystein über 10
+* 	CRP über 5
+* 	Nüchternglukose über 100
+* 	Blutdruck über 140 bzw. diastolischer Blutdruck über 90
+* 	Bewegungslosigkeit
+* 	Stress
+
+Dabei sind die wichtigsten Punkte zu Bekämpfung:
+* 	Stressreduzierung, um Inflammation zu verhindern
+* 	Bluttest: Lipid Panel, CRP, Homocysteine
+* 	Eisenreduzierung im Blut, weil Eisen zu Bildung von Plaque durch LDL führt
+* 	Rauchen aufhören und sich keinem Rauch aussetzen
+* 	Gewichtsverlust (5 Kilogramm können bereits signifikant das Herzinfarktrisiko senken)
+* 	Cholesterol Level unter 180 bringen, LDL Level unter 80 bringen und HDL über 60 und Verhältnis von Cholesterol zu HDL unter 2,5
+o	Dies entspricht einer Kost mit:
+o	geringem Anteil an Fleisch und tierischen Fetten,
+o	reichlich frischem Gemüse, Salaten und Obst,
+o	empfehlenswert: zwei Mahlzeiten mit Seefisch pro Woche,
+o	Verwendung pflanzlicher Öle (Oliven-, Soja-, Raps-, Maiskeimöl usw.),moderater Alkoholgenuss ist erlaubt (Männer <30 g/Tag, Frauen <20g/Tag)
+* 	Triglycerid Level unter 100
+* 	Gesättigte Fettsäuren vermeiden (haben den größten Effekt auf den LDL Wert)
+* 	Rot fermentierter Reis (Als Ersatz für die Statintherapie für jedermann - 600mg zwei Mal pro Tag)
+* 	Pflanzensterole (1800mg zwei Mal pro Tag)
+*	Policosanol (als Ersatz für die Statintherapie – 10mg zwei Mal pro Tag)
+* 	Vitamin E 
+* 	Phosphatidylcholin (Zellwandreparatur und Stimulation zum Abbau von arteriellem Plaque – 1500mg zwei Mal pro Tag)
+* 	Knoblauch  (900mg drei Mal pro Tag)
+* 	Curcumin (900mg/Tag)
+* 	Lipitor (ist ein Statin und reduziert Cholesterol um über 40% und erhöht den HDL Anteil um bis zu 10%)
+* 	Die Diät in dieser Übersicht einhalten (französische Studie aus den 1990er Jahren zeigte, dass eine gesunde Diät eine größere Wirkung auf den Cholesterol Spiegel hatte, als Statine es können)
+* 	Blutdruck unter 120/80 mm Hg ist optimal
+o	Magnesium (200mg zwei Mal pro Tag)
+o	Knoblauch (900mg drei Mal pro Tag)
+o	L-argenin (1g drei Mal täglich)
+o	EPA/DHA (800g zwei Mal pro Tag)
+o	Vitamin C (1000mg zwei Mal pro Tag)
+o	Vitamin E (200 international units zwei Mal pro Tag)
+o	Calcium (500mg pro Tag)
+o	Natrium (200mg pro Tag)
+o	ALA (250mg zwei Mal pro Tag)
+o	Grüner Tee
+* 	Homocystein unter 7,5 Mikromol pro Liter
+
+
+
+
