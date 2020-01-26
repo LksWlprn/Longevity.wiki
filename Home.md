@@ -11,7 +11,7 @@ Snacks:
 * 	Smoothies: Antioxidant Blast, Patriotic, Chocolate Mint, Peach Delight, Pina Colada
 <p>
 <p>
-
+Empfehlungen:
 * 	Kein Getreide, keine Fruchtsäfte, sehr wenig Melonen oder Beeren (niedriger glykämischer Ballast), wenig Nüsse, Bohnen, Linsen, Erbsen
 
 * 	Viel Kohl, Brokkoli, Rosenkohl, Grünkohl, Senf, Mangold, Kohlblätter, Spinat, Paprika, Kopfsalat, Chinakohl, Zucchini, Pak Choi, Zuckerschoten, Sellerie, Blumenkohl, Gurken
