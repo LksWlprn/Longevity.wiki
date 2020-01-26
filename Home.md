@@ -3,6 +3,8 @@ Die wichtigsten Faktoren unserer Alterung sind Inflammation, die Überreaktion u
 Um diesen entgegenzuwirken müssen die verschiedenen Bereiche unseres Körpers auf unterschiedliche Arten behandelt werden. Wir müssen auf unsere Verdauung, unser Gehirn, unser Herz-Kreislauf System, unser Hormonsystem, unseren Stoffwechsel und unsere Gene achten. Die fundierten wissenschaftlichen Quellen werden hier zur Übersichtlichkeit ausgelassen, aber es sei versichert, dass jede Empfehlung wissenschaftlich untermauert werden kann. <p>
 
 # Ernährung
+Kalorien sollten etwa zu 50% von Proteinen, zu 20% von Kohlenhydraten und zu 30% von Fetten stammen.
+
 Snacks:
 * 	Erdnüsse 
 * 	Pikanter Hummus mit ofengerösteter Paprika
