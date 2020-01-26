@@ -18,23 +18,23 @@ Mein wöchentlicher Ernährungsplan
 
 
 # Israelisches_Frühstück
-# Pome Grapefruit Shake
+# Pome_Grapefruit_Shake
 
 
-# Fiesta Omelett
-# Vollkornbrot mit gesalzenen Tomaten
+# Fiesta_Omelett
+# Vollkornbrot_mit_gesalzenen_Tomaten
 
 
-# Tripple Berry Cooler
-# All Bran Cerealien
+# Tripple_Berry_Cooler
+# All_Bran_Cerealien
 
 
-# Japanisches Frühstück
-# Eiweiß Omelett
+# Japanisches_Frühstück
+# Eiweiß_Omelett
 
 
-# Vollkornbrot mit Käse und grünem Tee
-# Schokoladen-Avocado Shake
+# Vollkornbrot_mit_Käse_und_grünem_Tee
+# Schokoladen-Avocado_Shake
 
 
 # Waldorfsalat mit cremigem Dressing
