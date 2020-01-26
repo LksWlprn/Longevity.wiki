@@ -1,6 +1,35 @@
 Willkommen im Longevity Wiki!
 Die wichtigsten Faktoren unserer Alterung sind Inflammation, die Überreaktion unseres Immunsystems, Glykation, die Quervernetzung in unserem Körper bildet und in so auf zellulärer Ebene versteift, Methylierung, intra- und extrazelluläre Rückstände, todesresistente Zellen oder Mutationen in unseren Genen und Mitochondrien.
 Um diesen entgegenzuwirken müssen die verschiedenen Bereiche unseres Körpers auf unterschiedliche Arten behandelt werden. Wir müssen auf unsere Verdauung, unser Gehirn, unser Herz-Kreislauf System, unser Hormonsystem, unseren Stoffwechsel und unsere Gene achten. Die fundierten wissenschaftlichen Quellen werden hier zur Übersichtlichkeit ausgelassen, aber es sei versichert, dass jede Empfehlung wissenschaftlich untermauert werden kann.
+Snacks:
+* 	Erdnüsse 
+* 	Pikanter Hummus mit ofengerösteter Paprika
+* 	Erdbeer-Bananen-Mousse
+* 	Avocados, Weintrauben, Kiwi, Orangen, Mandarinen, Melonen
+* 	Smoothies: Antioxidant Blast, Patriotic, Chocolate Mint, Peach Delight, Pina Colada
+
+* 	Kein Getreide, keine Fruchtsäfte, sehr wenig Melonen oder Beeren (niedriger glykämischer Ballast), wenig Nüsse, Bohnen, Linsen, Erbsen
+
+* 	Viel Kohl, Brokkoli, Rosenkohl, Grünkohl, Senf, Mangold, Kohlblätter, Spinat, Paprika, Kopfsalat, Chinakohl, Zucchini, Pak Choi, Zuckerschoten, Sellerie, Blumenkohl, Gurken
+
+* 	Stärkeblocker nutzen
+
+* 	Kein Saccharin nutzen (Blasenkrebs), kein Aspartam (Ungleichgewicht von Aminofettsäuren und Neurotransmittern), kein Acesulfam-K (genetische Schäden, Stimulation der Insulinproduktion), Stevia wird empfohlen (reduzierter Blutdruck, und Blutzucker, erhöhte Energie und mentale Aktivität), aber nicht in zu hohen Dosen (reduziert Spermienproduktion in Tieren)!
+
+* 	Gesättigte Fettsäuren erhöhen Cholesterol Level (höchsten 3 bis 7% der Kalorien, also 100 Kalorien pro Tag)
+
+* 	1:1 Omega-3 zu Omega-6 Fettsäuren konsumieren
+
+* 	Niemals Transfette konsumieren!
+
+* 	Rind, Schwein und Lamm sowie Milchprodukte wie Butter, Käse, Milch, Eis enthalten viele gesättigte Fettsäuren und müssen vermieden werden!
+
+* 	Fett sollte hauptsächlich durch Hähnchen, Fisch (reich an EPA und DHA), Nüsse, Blumensamen, Öle mit hohem Anteil an ungesättigten Fettsäuren, Gemüse mit wenig glykämischem Ballast und Tofu konsumiert werden
+
+* 	60g Proteine pro Tag, höchstens 30g pro Mahlzeit, da alles darüber hinaus als Fett gespeichert wird
+
+* 	Proteine konsumieren durch Früchte/Gemüse (1g), ein Ei (5g), eine Tasse Milch (10g), eine Tasse Bohnen (15g), 90g Hähnchen (25g), aber dennoch sollte man Eier und Milchprodukte meiden, also durch Früchte und Hähnchen ohne Fett Proteine zu sich nehmen
+
 
 Mein wöchentlicher Ernährungsplan
 ## Frühstück
