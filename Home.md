@@ -149,11 +149,11 @@ Dabei sind die wichtigsten Punkte zu Bekämpfung:
 * 	Rauchen aufhören und sich keinem Rauch aussetzen
 * 	Gewichtsverlust (5 Kilogramm können bereits signifikant das Herzinfarktrisiko senken)
 * 	Cholesterol Level unter 180 bringen, LDL Level unter 80 bringen und HDL über 60 und Verhältnis von Cholesterol zu HDL unter 2,5
-o	Dies entspricht einer Kost mit:
-o	geringem Anteil an Fleisch und tierischen Fetten,
-o	reichlich frischem Gemüse, Salaten und Obst,
-o	empfehlenswert: zwei Mahlzeiten mit Seefisch pro Woche,
-o	Verwendung pflanzlicher Öle (Oliven-, Soja-, Raps-, Maiskeimöl usw.),moderater Alkoholgenuss ist erlaubt (Männer <30 g/Tag, Frauen <20g/Tag)
+  o	Dies entspricht einer Kost mit:
+  o	geringem Anteil an Fleisch und tierischen Fetten,
+  o	reichlich frischem Gemüse, Salaten und Obst,
+  o	empfehlenswert: zwei Mahlzeiten mit Seefisch pro Woche,
+  o	Verwendung pflanzlicher Öle (Oliven-, Soja-, Raps-, Maiskeimöl usw.),moderater Alkoholgenuss ist erlaubt (Männer <30 g/Tag, Frauen <20g/Tag)
 * 	Triglycerid Level unter 100
 * 	Gesättigte Fettsäuren vermeiden (haben den größten Effekt auf den LDL Wert)
 * 	Rot fermentierter Reis (Als Ersatz für die Statintherapie für jedermann - 600mg zwei Mal pro Tag)
@@ -166,16 +166,16 @@ o	Verwendung pflanzlicher Öle (Oliven-, Soja-, Raps-, Maiskeimöl usw.),moderat
 * 	Lipitor (ist ein Statin und reduziert Cholesterol um über 40% und erhöht den HDL Anteil um bis zu 10%)
 * 	Die Diät in dieser Übersicht einhalten (französische Studie aus den 1990er Jahren zeigte, dass eine gesunde Diät eine größere Wirkung auf den Cholesterol Spiegel hatte, als Statine es können)
 * 	Blutdruck unter 120/80 mm Hg ist optimal
-o	Magnesium (200mg zwei Mal pro Tag)
-o	Knoblauch (900mg drei Mal pro Tag)
-o	L-argenin (1g drei Mal täglich)
-o	EPA/DHA (800g zwei Mal pro Tag)
-o	Vitamin C (1000mg zwei Mal pro Tag)
-o	Vitamin E (200 international units zwei Mal pro Tag)
-o	Calcium (500mg pro Tag)
-o	Natrium (200mg pro Tag)
-o	ALA (250mg zwei Mal pro Tag)
-o	Grüner Tee
+  o	Magnesium (200mg zwei Mal pro Tag)
+  o	Knoblauch (900mg drei Mal pro Tag)
+  o	L-argenin (1g drei Mal täglich)
+  o	EPA/DHA (800g zwei Mal pro Tag)
+  o	Vitamin C (1000mg zwei Mal pro Tag)
+  o	Vitamin E (200 international units zwei Mal pro Tag)
+  o	Calcium (500mg pro Tag)
+  o	Natrium (200mg pro Tag)
+  o	ALA (250mg zwei Mal pro Tag)
+  o	Grüner Tee
 * 	Homocystein unter 7,5 Mikromol pro Liter
 
 
