@@ -5,8 +5,19 @@ Um diesen entgegenzuwirken müssen die verschiedenen Bereiche unseres Körpers a
 Mein wöchentlicher Ernährungsplan
 ## Frühstück
 - [Israelisches_Frühstück](#Israelisches_Frühstück)
-- [Lunch1](#Lunch1)
-- [Abendessen1](#Abendessen1)
+- [Pome_Grapefruit_Shake](#Pome_Grapefruit_Shake)
+- [Fiesta_Omelett](#Fiesta_Omelett)
+- [Vollkornbrot_mit_gesalzenen_Tomaten](#Vollkornbrot_mit_gesalzenen_Tomaten)
+- [Tripple_Berry_Cooler](#Tripple_Berry_Cooler)
+- [All_Bran_Cerealien](#All_Bran_Cerealien)
+- [Japanisches_Frühstück](#Japanisches_Frühstück)
+- [Eiweiß_Omelett](#Eiweiß_Omelett)
+- [Vollkornbrot_mit_Käse_und_grünem_Tee](#Vollkornbrot_mit_Käse_und_grünem_Tee)
+- [Schokoladen-Avocado_Shake](#Schokoladen-Avocado_Shake)
+- [Waldorfsalat_mit_cremigem_Dressing](#Waldorfsalat_mit_cremigem_Dressing)
+- [Avocado_Salat](#Avocado_Salat)
+- [Tofu_Scramble](#Tofu_Scramble)
+- [Fruchtiger_Frühstücksquark](#Fruchtiger_Frühstücksquark)
 ## Mittagessen
 - [Frühstück2](#Frühstück2)
 - [Lunch2](#Lunch2)
