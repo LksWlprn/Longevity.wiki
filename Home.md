@@ -1,24 +1,24 @@
 Willkommen im Longevity Wiki!
 
 Wöchentlicher Ernährungsplan
-**Montag**
+## **Montag**
 - [Frühstück1](#Frühstück1)
 - [Lunch1](#Lunch1)
-**Dienstag**
+## **Dienstag**
 - [Frühstück2](#Frühstück2)
 - [Lunch2](#Lunch2)
-**Mittwoch**
+## **Mittwoch**
 - [Frühstück3](#Frühstück3)
 - [Lunch3](#Lunch3)
-**Donnerstag**
+## **Donnerstag**
 - [Frühstück4](#Frühstück4)
 - [Lunch4](#Lunch4)
-**Freitag**
+## **Freitag**
 - [Frühstück5](#Frühstück5)
 - [Lunch5](#Lunch5)
-**Samstag**
+## **Samstag**
 - [Frühstück6](#Frühstück6)
 - [Lunch6](#Lunch6)
-**Sonntag**
+## **Sonntag**
 - [Frühstück7](#Frühstück7)
 - [Lunch7](#Lunch7)
