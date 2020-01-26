@@ -115,13 +115,13 @@ Unsere Gedanken führen in unserem Gehirn zur Bildung neuer Neuronenverbindungen
 * 	Atemübungen können Reizüberflutung lindern (GABA Ausschüttung) und somit Stress reduzieren (hilft gegen Bluthochdruck), die Aktivität der Großhirnrinde synchronisieren und so die Konzentration verbessern als auch das Gedächtnis verbessern
 * 	Kein Alkohol und keine Drogen
 Natürliche Nahrungsergänzung für ein gesundes Gehirn:
-* 	Vinpocetin (10 mg zwei Mal täglich)
-* 	Phosphatidylserin (100 mg pro Tag)
-* 	Acetyl-L-Carnitin (500 mg zwei Mal täglich)
-* 	Ginkgo Biloba (100 mg zwei Mal täglich)
-* 	EPA/DHA (je 1000 mg täglich)
-* 	Phosphatidylcholin (900 Milligramm drei Mal pro Tag)
-* 	SAMe (300 Milligramm zwei Mal pro Tag)
+  * 	Vinpocetin (10 mg zwei Mal täglich)
+  * 	Phosphatidylserin (100 mg pro Tag)
+  * 	Acetyl-L-Carnitin (500 mg zwei Mal täglich)
+  * 	Ginkgo Biloba (100 mg zwei Mal täglich)
+  * 	EPA/DHA (je 1000 mg täglich)
+  * 	Phosphatidylcholin (900 Milligramm drei Mal pro Tag)
+  * 	SAMe (300 Milligramm zwei Mal pro Tag)
 Bei Schlafbeschwerden: L-Theanin kommt in Tee vor und wirkt entspannend, GABA (500 mg vor dem Schlafengehen), Melatonin (1 mg ausschließlich direkt vor dem Schlafengehen und nicht mitten in der Nacht)
 
 # Nahrungsergänzung:
@@ -156,14 +156,14 @@ empfehlenswert: zwei Mahlzeiten mit Seefisch pro Woche,
 Verwendung pflanzlicher Öle (Oliven-, Soja-, Raps-, Maiskeimöl usw.),moderater Alkoholgenuss ist erlaubt (Männer <30 g/Tag, Frauen <20g/Tag)
 * 	Triglycerid Level unter 100
 * 	Gesättigte Fettsäuren vermeiden (haben den größten Effekt auf den LDL Wert)
-* 	Rot fermentierter Reis (Als Ersatz für die Statintherapie für jedermann - 600mg zwei Mal pro Tag)
-* 	Pflanzensterole (1800mg zwei Mal pro Tag)
-*	Policosanol (als Ersatz für die Statintherapie – 10mg zwei Mal pro Tag)
-* 	Vitamin E 
-* 	Phosphatidylcholin (Zellwandreparatur und Stimulation zum Abbau von arteriellem Plaque – 1500mg zwei Mal pro Tag)
-* 	Knoblauch  (900mg drei Mal pro Tag)
-* 	Curcumin (900mg/Tag)
-* 	Lipitor (ist ein Statin und reduziert Cholesterol um über 40% und erhöht den HDL Anteil um bis zu 10%)
+  * 	Rot fermentierter Reis (Als Ersatz für die Statintherapie für jedermann - 600mg zwei Mal pro Tag)
+  * 	Pflanzensterole (1800mg zwei Mal pro Tag)
+  *	Policosanol (als Ersatz für die Statintherapie – 10mg zwei Mal pro Tag)
+  * 	Vitamin E 
+  * 	Phosphatidylcholin (Zellwandreparatur und Stimulation zum Abbau von arteriellem Plaque – 1500mg zwei Mal pro Tag)
+  * 	Knoblauch  (900mg drei Mal pro Tag)
+  * 	Curcumin (900mg/Tag)
+  * 	Lipitor (ist ein Statin und reduziert Cholesterol um über 40% und erhöht den HDL Anteil um bis zu 10%)
 * 	Die Diät in dieser Übersicht einhalten (französische Studie aus den 1990er Jahren zeigte, dass eine gesunde Diät eine größere Wirkung auf den Cholesterol Spiegel hatte, als Statine es können)
 * 	Blutdruck unter 120/80 mm Hg ist optimal
   * 	Magnesium (200mg zwei Mal pro Tag)
