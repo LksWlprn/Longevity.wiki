@@ -38,7 +38,7 @@ Empfehlungen:
 * 	Proteine konsumieren durch Früchte/Gemüse (1g), ein Ei (5g), eine Tasse Milch (10g), eine Tasse Bohnen (15g), 90g Hähnchen (25g), aber dennoch sollte man Eier und Milchprodukte meiden, also durch Früchte und Hähnchen ohne Fett Proteine zu sich nehmen
 
 
-Mein wöchentlicher Ernährungsplan
+Mein wöchentlicher Ernährungsplan - Zu jeder Mahlzeit Wasser (keine Softdrinks oder Säfte) trinken
 # Frühstück
 - [Israelisches_Frühstück](#Israelisches_Frühstück)
 - [Pome_Grapefruit_Shake](#Pome_Grapefruit_Shake)
