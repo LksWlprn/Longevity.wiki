@@ -148,12 +148,12 @@ Dabei sind die wichtigsten Punkte zu Bekämpfung:
 * 	Eisenreduzierung im Blut, weil Eisen zu Bildung von Plaque durch LDL führt
 * 	Rauchen aufhören und sich keinem Rauch aussetzen
 * 	Gewichtsverlust (5 Kilogramm können bereits signifikant das Herzinfarktrisiko senken)
-* 	Cholesterol Level unter 180 bringen, LDL Level unter 80 bringen und HDL über 60 und Verhältnis von Cholesterol zu HDL unter 2,5
-  * 	Dies entspricht einer Kost mit:
-  * 	geringem Anteil an Fleisch und tierischen Fetten,
-  * 	reichlich frischem Gemüse, Salaten und Obst,
-  * 	empfehlenswert: zwei Mahlzeiten mit Seefisch pro Woche,
-  * 	Verwendung pflanzlicher Öle (Oliven-, Soja-, Raps-, Maiskeimöl usw.),moderater Alkoholgenuss ist erlaubt (Männer <30 g/Tag, Frauen <20g/Tag)
+* 	Cholesterol Level unter 180 bringen, LDL Level unter 80 bringen und HDL über 60 und Verhältnis von Cholesterol zu HDL unter 2,5 <p>
+Dies entspricht einer Kost mit:
+geringem Anteil an Fleisch und tierischen Fetten,
+reichlich frischem Gemüse, Salaten und Obst,
+empfehlenswert: zwei Mahlzeiten mit Seefisch pro Woche,
+Verwendung pflanzlicher Öle (Oliven-, Soja-, Raps-, Maiskeimöl usw.),moderater Alkoholgenuss ist erlaubt (Männer <30 g/Tag, Frauen <20g/Tag)
 * 	Triglycerid Level unter 100
 * 	Gesättigte Fettsäuren vermeiden (haben den größten Effekt auf den LDL Wert)
 * 	Rot fermentierter Reis (Als Ersatz für die Statintherapie für jedermann - 600mg zwei Mal pro Tag)
