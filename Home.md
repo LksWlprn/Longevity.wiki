@@ -212,3 +212,30 @@ Verwendung pflanzlicher Öle (Oliven-, Soja-, Raps-, Maiskeimöl usw.),moderater
 * 	Homocystein unter 7,5 Mikromol pro Liter
 
 # Bewegung
+
+Entgiftung:
+Es gibt verschiedene Stoffe, wie Amyloide, Lipofuszin, todesresistente Zellen oder mit mutierten Mitochondrien vollgestopfte Zellen, die den Körper auf zellulärer Ebene vergiften und von unserem eigenen Körper erzeugt werden. Daneben existieren jedoch auch unglaublich viele Stoffe, die aus der Umwelt in unsere Nahrung und durch unsere Atemwege in unseren Körper gelangen, wie Feinstaub, Mikroplastik, radioaktive Strahlung oder Schadstoffe in elektronischen Geräten, Kinderspielzeug oder in verschiedenen Styling Produkten, wie Toilettenreinigern, Haarspray oder Lufterfrischern. Manche vermuten sogar Gefahren in der Strahlung elektronischer Geräte. Folgende Dinge kann man tun, um sich von diesen inneren und äußeren Toxinen zu befreien:
+* 	Amyloide sind ein Hauptsymptom der Alzheimer Krankheit und bilden einen Plaque im Gehirn, der noch nicht vollständig bekämpft werden kann. In wenigen Jahren sollten jedoch für die Massen erhältliche Medikamente zur Verfügung stehen, die die Antikörper im Immunsystem auf Amyloide richtet und sie bekämpft.
+* 	Lipofuszin bezeichnet man unseren intrazellulären Müll der leider ebenfalls erst in Zukunft behandelt werden kann, da bestimmte Peilmoleküle von Zellen ausgebildet werden müssen, um Lipofuszin zu erkennen, die genetische Veränderungen erfordern, weshalb zuerst eine sichere Gentherapie entwickelt werden muss.
+* 	Seneszente Zellen besitzen ein bestimmtes Protein nicht, dass ihnen sagt, wann sie sich zerstören müssen, da ihre Telomere zu kurz sind. Daher muss dieses Protein in den Körper injiziert werden, um Seneszente Zellen vorzubeugen. Eine andere Methode für todesresistente Zellen verfolgt den Ansatz, ein Protein, das die Apoptose von todesresistenten Zellen hemmt, durch ein Gen zu hemmen, das in den Zellkern eingebaut wird.
+* 	Mutationen von Mitochondrien können entweder durch allotopische Expression, also dem Einbau von mitochondrialer DNS in den Zellkern verhindert werden. Die für das Altern wichtigen Folgen mitochondrialer Mutationen können aber einfacher aufgehalten werden, da sie durch niedrige NAD+ Konzentrationen in der Zelle auftreten, weshalb sie eine neue Reaktion zur Energieproduktion wählt, die schädliches LDL begünstigt. Daher können NAD+ Konzentrationen beispielsweise durch Zunahme von NMN (300 mg/Tag), Niagen (500 mg/Tag) oder einfach Vitamin B3 erhöht werden. NAD+ ist unter anderem auch für die Konvertierung von Nahrung in Energie und die Reparatur von beschädigter DNS zuständig.
+* 	Ofenreiniger, Toilettenreiniger und Glasreiniger vermeiden und stattdessen Zitronensaft, Backpulver, Borax und Essig verwenden
+* 	Innenraumluft enthält Bakterien, Viren, Hausstaubmilben, Pollen, Rauch, tote Haut und sollte daher durch Luftfilter gereinigt werden
+* 	Luftfeuchtigkeit zwischen 40 und 50% 
+* 	Hauspflanzen können Formaldehyd und Benzen filtern und natürlich die CO2 Konzentration verringern und sollten daher als sekundärer Luftfilter angeschafft werden
+* 	Drucker, Kopierer und Faxgeräte in abgetrennten Räumen aufbewahren und diese Räume gut lüften, da diese Geräte Ultrafeinstaub produzieren können, der mit der Schädlichkeit Zigarettenrauch verglichen werden kann
+* 	Keine chemische Reinigung von Kleidung durchführen (hohe Krebsraten)
+* 	Gasofen statt Holzkohleofen nutzen
+* 	Radon Gehalt in der Luft überprüfen und Radonschutz installieren, wenn nötig (In Deutschland ist die Radonbelastung relativ gut untersucht. Die Konzentration von 100 Bq/m³ wird in Gebäuden nur in wenigen Regionen überschritten. Hierzu gehören zum Beispiel das Erzgebirge, der Thüringer Wald, der Bayerische Wald, die Eifel, der Schwarzwald, das Fichtelgebirge, der Harz und Teile des Alpenvorlandes)
+* 	Keine Raucher in der Wohnung zulassen
+* 	Desinfektionsmittel nutzen (1/3 Isopropyl, 1/3 Alkohol, 1/3 Wasser)
+* 	Kein Bleichmittel nutzen (sondern Backpulver oder Borax)
+* 	Statt Glasreiniger weißen Essig und Wasser
+* 	Vermeidung von Antibiotika durch mehr pflanzliche Nahrung als fleischliche
+* 	Fett von rotem Fleisch entfernen und Haut von Geflügel entfernen
+* 	Kein Aluminium benutzen (keine Alufolie) und Antitranspirant ohne Aluminium nutzen
+* 	Ausschließlich Fisch mit wenig Quecksilber konsumieren (Austern, Garnelen, Hering, Lachs, Hummer, Pollack, Umberfisch, Hechtdorsch, Languste, Wels, Kabeljau/Dorsch, Makrele)
+* 	Entgiftende Antioxidantien (durch Konsum von Brokkoli, Blumenkohl, Grünkohl, Kraut, Rosenkohl, chinesischer Senfkohl)
+* 	Schwermetalleliminierung durch Knoblauch, Zwiebeln, Zitronen, grünen Tee oder Rosmarin
+* 	Leberfunktion stärken durch Mariendistel und Alpha-Liponsäure sowie durch Glutathion, das als Antioxidans und als Leberentgifter wirkt
+* 	Optimierung der Enzymfunktion durch Vitamin C, Magnesium, Selen und Vitamin B
