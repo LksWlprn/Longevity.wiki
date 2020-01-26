@@ -105,9 +105,9 @@ Unsere Gedanken führen in unserem Gehirn zur Bildung neuer Neuronenverbindungen
 * 	Optimismus, Vertrauen, Entspannung, Lässigkeit, Toleranz
 * 	Zufriedenheit, Balance (zwischen Familie/Freunden, Arbeit und Selbstverwirklichung)
 * 	Training durch Lesen, Problemlösung (wie Kreuzworträtsel, Sudoku, Schach, andere Spiele, Programmieren, Matheaufgaben lösen, Finanzen) und Lernen (z.B. Sprachen)
-* 	Ziele erreichen, um Dopaminlevel zu erhöhen, jedoch darauf achten, dass die Dopamin-ausschüttung nicht zu einer Sucht führt
+* 	Ziele erreichen, um Dopaminlevel zu erhöhen, jedoch darauf achten, dass die Dopaminausschüttung nicht zu einer Sucht führt
 * 	Vermeidung von Kohlenhydraten mit hohem glykämischen Index
-* 	Meditation (Stressminderung, Angstminderung, Reduktion von inflammatorischen Che-mikalien, höhere Aufmerksamkeitsspanne, reduziert eventuell Gedächtnisverlust und den Blutdruck)
+* 	Meditation (Stressminderung, Angstminderung, Reduktion von inflammatorischen Chemikalien, höhere Aufmerksamkeitsspanne, reduziert eventuell Gedächtnisverlust und den Blutdruck)
 * 	Bewegung stimuliert das Gehirn und schüttet Endorphine aus, die Stress reduzieren, sollte aber direkt vor dem Schlafen vermieden werden
 * 	Vor dem Schlafen eine nicht-stimulierende entspannende Routine finden (z.B. lesen, ASMR)
 * 	Die Ernährungstipps dieser Übersicht einhalten
