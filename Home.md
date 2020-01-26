@@ -92,6 +92,7 @@ Mein wöchentlicher Ernährungsplan - Zu jeder Mahlzeit Wasser (keine Softdrinks
 * 1/4 grüne Paprika
 * 1/4 in Scheiben geschnittene Gurke
 * 90g gekochter Lachs
+<p>
 
 - 286 Kalorien
 - 12g Fett
@@ -104,6 +105,18 @@ Mein wöchentlicher Ernährungsplan - Zu jeder Mahlzeit Wasser (keine Softdrinks
 ## Tripple_Berry_Cooler
 ## All_Bran_Cerealien
 ## Japanisches_Frühstück
+* 1 Tasse Miso-Suppe
+* 1/4 gedämpfter brauner Reis
+* Nori-Algen in Streifen geschnitten
+* 30g Natto
+* 120g mit grünem Tee pochierter Lachs
+* 5-10 japanische Gurken
+<p>
+
+- 412 Kalorien
+- Fett: 15g
+- Protein: 37g
+- Kohlenhydrate: 25g
 ## Eiweiß_Omelett
 ## Vollkornbrot_mit_Käse_und_grünem_Tee
 ## Schokoladen-Avocado_Shake
